@@ -1,4 +1,4 @@
-# Config
+# Config file
 ### Price
 Price is the value of one Diamond in USD. By default 1 Diamond is the equivalent of $100.
 ### Lang
@@ -35,6 +35,8 @@ The alias for `/cryptomarket` is `/cm`.
 * Command parameters inside `[...]` are **optional**
 * Command parameters inside `<...>` are **required**
 
+**!!! For cryptocurrencies whose name contains spaces, use '-' instead of it. (i.e. `bitcoin-gold`) !!!**
+
 
 ## Help
 Displays a list of commands and explains their use.
@@ -61,7 +63,7 @@ Shows current balance.
 
 
 ## Withdraw
-Exchanges cryptocurrencies to Diamonds.
+Exchanges cryptocurrencies for Diamonds.
 
 ### Command
 `/cm withdraw <amount> <crypto>`
@@ -71,13 +73,13 @@ Exchanges cryptocurrencies to Diamonds.
 `<crypto>` is the cryptocurrency from Your balance You want to withdraw.
 
 ### Example
-`/cm witdraw 1 bitcoin` - Withdraws bitcoins of worth equivalent to 1 Diamond.
+`/cm witdraw 1 bitcoin` - Withdraws Bitcoins of worth equivalent to 1 Diamond.
 
-`/cm withdraw all iota` - Withdraws all diamonds come from IOTA from Your balance.
+`/cm withdraw all iota` - Withdraws all Diamonds that come from IOTA from Your balance.
 
 
 ## Deposit
-Exchanges Diamonds to cryptocurrencies.
+Exchanges Diamonds for cryptocurrencies.
 
 ### Command
 `/cm deposit <amount> <crypto>`
@@ -87,7 +89,7 @@ Exchanges Diamonds to cryptocurrencies.
 `<crypto>` is the cryptocurrency You want to get.
 
 ### Example
-`/cm deposit 1 bitcoin` - Exchanges 1 Diamond to bitcoins.
+`/cm deposit 1 ethereum-classic` - Exchanges 1 Diamond for Ethereum Classic.
 
 
 ## Transfer
@@ -103,29 +105,31 @@ Transfers Your cryptocurrency to another Player's account.
 `<toPlayer>` is the player's name You want to transfer the crypto.
 
 ### Example
-`/cm transfer bitcoin 0.023 Evirth` - Transfers 0.023 bitcoin to player Evirth.
+`/cm transfer bitcoin 0.023 Evirth` - Transfers 0.023 Bitcoin to player Evirth.
 
-`/cm transfer bitcoin 2d Evirth` - Transfers amount of bitcoins equivalent to worth of 2 Diamonds to player Evirth.
+`/cm transfer bitcoin 2d Evirth` - Transfers amount of Bitcoins equivalent to worth of 2 Diamonds to player Evirth.
 
-`/cm transfer lisk all Evirth` - Transfers all Lisk coins You have to player Evirth.
+`/cm transfer lisk all Evirth` - Transfers all Lisk coins You have, to player Evirth.
 
 
 ## Exchange
-Exchanges cryptocurrency to another one.
+Exchanges cryptocurrency for another one.
 
 ### Command
-`/cm exchange <fromCrypto> <amount> <toCrypto>`
+`/cm exchange <fromCrypto> <amount>[d] <toCrypto>`
 
 `<fromCrypto>` is the cryptocurrency You want to exchange.
 
-`<amount>` is the amount of cryptocurrency to exchange.
+`<amount>[d]` is the amount of cryptocurrency to exchange. If comes with letter 'd' at the end, then amount means amount of Diamonds in specified cryptocurrency.
 
 `<toCrypto>` is the cryptocurrency You want to get.
 
 ### Example
-`/cm exchange bitcoin 0.023 iota` - Exchanges 0.023 bitcoin to IOTA.
+`/cm exchange bitcoin 0.023 iota` - Exchanges 0.023 Bitcoin for IOTA.
 
-`/cm exchange lisk all iota` - Exchanges all Lisk coins You have to IOTA.
+`/cm exchange tether 2d bitcoin-cash` - Exchanges amount of Theter equivalent to worth of 2 Diamonds for Bitcoin Cash.
+
+`/cm exchange lisk all iota` - Exchanges all Lisk coins You have, for IOTA.
 
 
 ## Price
@@ -150,7 +154,7 @@ Shows the global data like market cap, 24h volume, BTC dominance.
 
 
 ## Stats
-Shows the statistics.
+Shows the statistics (how many Diamonds You've deposited and withdrawn so far).
 
 ### Command
 `/cm stats [player]`
@@ -170,9 +174,9 @@ Shows the transaction history.
 ### Example
 `/cm history 2` - Displays the second page of Your transaction history.
 
-`/cm history Evirth` - Displays the first page of Evirth's transaction history.
+`/cm history Evirth` - Displays the first page of Evirth's transaction history. Requires `cryptomarket.admin` permission.
 
-`/cm history Evirth 3` - Displays the third page of Evirth's transaction history.
+`/cm history Evirth 3` - Displays the third page of Evirth's transaction history. Requires `cryptomarket.admin` permission.
 
 
 ## Add
@@ -188,9 +192,9 @@ Adds the balance to a specific player.
 `<crypto>` is the cryptocurrency You want to give.
 
 ### Example
-`/cm add Evirth 2 bitcoin` - Gives Evirth 2 bitcoins.
+`/cm add Evirth 2 bitcoin` - Gives Evirth 2 Bitcoins.
 
-`/cm add Evirth 2d bitcoin` - Gives Evirth the amount of bitcoin coins equivalent to worth of 2 Diamonds.
+`/cm add Evirth 2d bitcoin` - Gives Evirth the amount of Bitcoin coins equivalent to worth of 2 Diamonds.
 
 
 ## Remove
@@ -206,8 +210,8 @@ Removes the balance of a specific player.
 `<crypto>` is the cryptocurrency You want to remove.
 
 ### Example
-`/cm remove Evirth 2 bitcoin` - Removes Evirth's 2 bitcoins.
+`/cm remove Evirth 2 bitcoin` - Removes Evirth's 2 Bitcoins.
 
-`/cm remove Evirth 2d bitcoin` - Removes Evirth the amount of bitcoin coins equivalent to worth of 2 Diamonds.
+`/cm remove Evirth 2d bitcoin` - Removes Evirth the amount of Bitcoin coins equivalent to worth of 2 Diamonds.
 
-`/cm remove Evirth all bitcoin` - Removes all Evirth's bitcoins.
+`/cm remove Evirth all bitcoin` - Removes all Evirth's Bitcoins.
