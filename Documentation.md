@@ -30,6 +30,11 @@ Gives access to commands:
 ### cryptomarket.*
 Gives access to all commands.
 
+### Additionally (cryptomarket.admin contains them):
+* cryptomarket.balance.others
+* cryptomarket.history.others
+* cryptomarket.stats.others
+
 # Commands
 The alias for `/cryptomarket` is `/cm`.
 * Command parameters inside `[...]` are **optional**
