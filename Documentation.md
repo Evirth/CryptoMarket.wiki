@@ -184,6 +184,13 @@ Shows the transaction history.
 `/cm history Evirth 3` - Displays the third page of Evirth's transaction history. Requires `cryptomarket.admin` permission.
 
 
+## Top
+Shows a list of the best investors on the server.
+
+### Command
+`/cm top`
+
+
 ## Add
 Adds the balance to a specific player.
 
