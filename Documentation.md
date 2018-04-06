@@ -20,6 +20,7 @@ Gives access to commands:
 * global
 * stats
 * history
+* top
 ### cryptomarket.admin
 Gives access to commands:
 * add
